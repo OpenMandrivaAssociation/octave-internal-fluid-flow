@@ -3,11 +3,11 @@
 Summary:	A toolbox for internal fluid flow for GNU Octave
 Name:		octave-internal-fluid-flow
 Version:	1.0.0
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Sciences/Mathematics
 #Url:		https://packages.octave.org/internal-fluid-flow/
-Url:		https://github.com/aumpierre-unb/Internal-Fluid-Flow-for-GNU-Octave/
+Url:		https://packages.octave.org/
 Source0:	https://github.com/aumpierre-unb/Internal-Fluid-Flow-for-GNU-Octave/archive/v%{version}/internal-fluid-flow-%{version}.tar.gz
 
 BuildRequires:  octave-devel >= 4.0.0
